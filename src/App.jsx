@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import Logo from "./assets/WhatsApp Image 2026-04-16 at 19.34.50.jpeg";
+import Logo from "./assets/WhatsApp Image 2026-04-15 at 18.51.46.jpeg";
 import "./App.css";
 
 export default function Portfolio() {
@@ -8,23 +8,23 @@ export default function Portfolio() {
   useEffect(() => {
     const lista = [
       {
-        nome: "Plataforma de Acompanhamento Escolar",
-        descricao: "Sistema para monitorar o desempenho dos alunos, com relatórios individuais, registro de atividades e evolução pedagógica.",
+        nome: "Planejador de Aulas Inteligente",
+        descricao: "Sistema para criação de planos de aula personalizados, com sugestões de atividades e organização semanal.",
         link: "#"
       },
       {
-        nome: "Agenda Digital do Educador",
-        descricao: "Aplicação para organização de tarefas pedagógicas, planejamento de aulas e acompanhamento de compromissos escolares.",
+        nome: "Diário de Classe Digital",
+        descricao: "Aplicação para registro de presença, notas e acompanhamento do desempenho dos alunos.",
         link: "#"
       },
       {
-        nome: "Sistema de Intervenção Pedagógica",
-        descricao: "Ferramenta para registrar dificuldades de aprendizagem e aplicar planos de intervenção personalizados para cada aluno.",
+        nome: "Banco de Atividades Pedagógicas",
+        descricao: "Plataforma para cadastro e compartilhamento de atividades educacionais entre professores.",
         link: "#"
       },
       {
-        nome: "Portal de Comunicação Escola-Família",
-        descricao: "Plataforma que facilita a comunicação entre professores, equipe pedagógica e responsáveis, com envio de avisos e relatórios.",
+        nome: "Sistema de Avaliação Formativa",
+        descricao: "Ferramenta para criação de avaliações com feedback contínuo e acompanhamento em tempo real.",
         link: "#"
       }
     ];
@@ -36,7 +36,7 @@ export default function Portfolio() {
     <div>
       <header>
         <nav className="container">
-          <h1>Aline da Silva Marques</h1>
+          <h1>Maria Emília Mendes Reis</h1>
           <ul>
             <li><a href="#sobre">Sobre</a></li>
             <li><a href="#projetos">Projetos</a></li>
@@ -47,14 +47,17 @@ export default function Portfolio() {
 
       <section className="hero container">
         <img src={Logo} alt="Foto" className="foto" />
-        <h2>Desenvolvedora</h2>
-        <p>Unindo cuidado com tecnologia para transformar a saúde.</p>
+        <h2>Professora</h2>
+        <p>Educação transformando vidas através do conhecimento.</p>
       </section>
 
       <section id="sobre" className="container">
         <h2>Sobre Mim</h2>
         <p>
-          Sou desenvolvedora , criando soluções digitais para melhorar processos hospitalares.
+          Sou professora dedicada e apaixonada pela educação. Busco aplicar metodologias inovadoras e utilizar a tecnologia para melhorar o processo de ensino-aprendizagem.
+        </p>
+        <p>
+          Tenho experiência com planejamento de aulas, desenvolvimento de atividades e acompanhamento do desempenho dos alunos.
         </p>
       </section>
 
@@ -72,9 +75,8 @@ export default function Portfolio() {
       </section>
 
       <footer id="contato">
-        <p>© 2026 - Aline da Silva Marques</p>
+        <p>© 2026 - Maria Emília Mendes Reis | Contato: emiliareis4@gmail.com</p>
       </footer>
     </div>
   );
 }
-
